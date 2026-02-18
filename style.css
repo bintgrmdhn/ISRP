@@ -1,20 +1,29 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-* 
-{
+::-webkit-scrollbar {
+    background: #ffffff;
+    width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ec1c54;
+    border-radius: 10px;
+}
+
+* {
     font-family: 'Poppins', sans-serif;
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-body
-{
+body {
     background: #000;
     min-height: 200vh;
+    overflow-x: hidden;
 }
 
-header{
+header {
     position: fixed;
     top: 0;
     left: 0;
@@ -25,11 +34,10 @@ header{
     transition: 0.6s;
     padding: 40px 100px;
     z-index: 100000;
-}   
+}
 
-header.sticky
-{
-    background: #ec1c54;
+header.sticky {
+    background: #0f0f0f;
     padding: 18px 100px;
 }
 
@@ -92,48 +100,30 @@ header .nav-group {
     box-shadow: 0 0 25px #ec1c54;
 }
 
-.banner
-{
-    position: relative;
-    width: 100%;
-    height: 100vh;
-    background: url(https://media.istockphoto.com/id/1432965103/video/neon-flash-light-structures-hi-tech-neon-sci-fi-tunel-trendy-neon-glow-lines-form-pattern-and.jpg?s=640x640&k=20&c=9tpJzfgnVaqrFa6S9HHtUXVRQNKWFGKw34yTyewlZyM=);
-    background-size: cover;
-}
-
 header.sticky .logo,
-header.sticky ul li a
-{
+header.sticky ul li a {
     color: #ffffff;
 }
 
-header.sticky ul li a:hover
-{
-    color: #ffffff;
-    text-shadow: 0 0 20px #ffffff;
+header.sticky ul li a:hover {
+    color: #ec1c54;
+    text-shadow: 0 0 20px #ec1c54;
 }
 
-.container{
+.container {
     width: 100%;
     height: 100vh;
-    overflow-y: scroll;
-    scroll-snap-type: y mandatory;
 }
-.home{
+
+.home {
     width: 100%;
-    height: 100vh;  
+    height: 100%;
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 50px;
-    color: #fff;
-    scroll-snap-align: start;
-    background: linear-gradient(454deg, #ff0f87, #ff8c0f);
+    background: linear-gradient(to top, #ec1c54, #ffffff);
 }
-.home img{
-    width: 350px;
-}
-.about{
+
+.about {
     width: 100%;
     height: 100vh;
     display: flex;
@@ -144,10 +134,12 @@ header.sticky ul li a:hover
     scroll-snap-align: start;
     background: linear-gradient(454deg, #7700ff, #0fa7ff);
 }
-.about img{
+
+.about img {
     width: 350px;
 }
-.rules{
+
+.rules {
     width: 100%;
     height: 100vh;
     display: flex;
@@ -158,10 +150,12 @@ header.sticky ul li a:hover
     scroll-snap-align: start;
     background: linear-gradient(454deg, #a200ff, #ff0f87);
 }
-.rules img{
+
+.rules img {
     width: 350px;
 }
-.shop{
+
+.shop {
     width: 100%;
     height: 100vh;
     display: flex;
@@ -172,10 +166,12 @@ header.sticky ul li a:hover
     scroll-snap-align: start;
     background: linear-gradient(454deg, #eeff00, #ff8c0f);
 }
-.shop img{
+
+.shop img {
     width: 350px;
 }
-.support{
+
+.support {
     width: 100%;
     height: 100vh;
     display: flex;
@@ -186,6 +182,7 @@ header.sticky ul li a:hover
     scroll-snap-align: start;
     background: linear-gradient(454deg, #00ffea, #0fff23);
 }
-.support img{
+
+.support img {
     width: 350px;
 }
