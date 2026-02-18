@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INDONESIA STATE ROLEPLAY</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="nav-group">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo" style="height: 25px; width: auto;">
+            </div>
+            <ul class="nav-links">
+                <li><a href="home">Home</a></li>
+                <li><a href="about">About</a></li>
+                <li><a href="rules">Rules</a></li>
+                <li><a href="shop">Shop</a></li>
+                <li><a href="support">Support</a></li>
+            </ul>
+        </div>
+        <div class="btns">
+            <button class="btn">Login</button>
+        </div>
+
+    </header>
+    <section class="banner"></section>
+    <script type="text/javascript">
+        window.addEventListener('scroll', function() {
+            var header = document.querySelector('header');
+            header.classList.toggle('sticky', window.scrollY > 0);
+        })
+    </script>
+    <video src="videos/intro.mp4" autoplay muted loop></video>
+    <div class="container">
+        <div class="home">
+            <img src="images/pic-1.png">
+            <h2>Home</h2>
+        </div>
+        <div class="about">
+            <img src="images/pic-2.png">
+            <h2>About</h2>
+        </div>
+        <div class="rules">
+            <img src="images/pic-3.png">
+            <h2>Rules</h2>
+        </div>
+        <div class="shop">
+            <img src="images/pic-4.png">
+            <h2>Shop</h2>
+        </div>
+        <div class="support">
+            <img src="images/pic-5.png">
+            <h2>Support</h2>
+        </div>
+    </div>
+</body>
+</html>
